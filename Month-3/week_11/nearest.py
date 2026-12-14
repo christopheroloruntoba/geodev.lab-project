@@ -9,7 +9,7 @@ centres = wards[["ward_name","geometry"]].copy()
 centres["geometry"]= wards.centroid
 
 nearest = gpd.sjoin_nearest(
-    centres, facilities[["name", "geometry"], how="left", distance_col="distance_m"]
+    centres, facilities[["name", "geometry"]], how="left", distance_col="distance_m"
 )
 nearest["distance_m"] = (nearest["distance_m"] / 1000).round(2)
 print(nearest[["ward_name", "name", "distance_km"]])

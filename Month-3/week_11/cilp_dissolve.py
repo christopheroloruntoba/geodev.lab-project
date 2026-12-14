@@ -11,7 +11,7 @@ print("Road length in Agodi:", round(agodi_roads.length.sum() /1000,2), "km")
 
 # Merging wards into lgas
 
-lgs = wards.dissolve(by="lga_name")
-print(lga.reset_index()[[lga_name]])
+lga = wards.dissolve(by="lga_name")
+print(lga.reset_index()[["lga_name"]])
 print("LGA area:",round(lga.area.iloc[0] / 1000000, 1), "km2")
 
