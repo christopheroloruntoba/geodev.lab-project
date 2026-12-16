@@ -11,7 +11,7 @@ reach["geometry"] = facilities.buffer(2000)
 print("Buffered", len(reach), "facilities")
 
 # count the facilitities per ward
-joined = gpd.sjoin(facilities, ward[["ward_name", "geometry"]], how="inner", predicate="within")
+joined = gpd.sjoin(facilities, wards[["ward_name", "geometry"]], how="inner", predicate="within")
 
 counts = joined.groupby("ward_name").size().rename("facility_count").reset_index()
 wards = wards.merge(counts, on="ward_name", how="left")
