@@ -1,0 +1,6 @@
+2026-12-29 15:57:12,676 INFO Converted akinyele.csv: 29 points
+2026-12-29 15:57:12,678 ERROR Failed on egbeda.csv: missing columns: ['latitude', 'longitude']
+2026-12-29 15:57:12,744 INFO Converted ibadan_north.csv: 28 points
+2026-12-29 15:57:12,808 INFO Converted ibadan_north_east.csv: 21 points
+2026-12-29 15:57:12,878 INFO Converted ibadan_south_west.csv: 17 points
+2026-12-29 15:57:12,929 INFO Converted ido.csv: 10 points
